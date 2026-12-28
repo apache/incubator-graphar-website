@@ -5,7 +5,7 @@ sidebar_position: 3
 
 ## Initiate discussion in the community private mailing group
 Any Apache GraphAr (incubating) PPMC member can initiate a voting discussion.
-After PPMC member finds any valuable contributions from community contributors and obtains the consent of the candidate, they can initiate a discussion on GraphAr's private mailing list.
+After a PPMC member finds any valuable contributions from community contributors and obtains the consent of the candidate, they can initiate a discussion on GraphAr's private mailing list.
 In the discussion email, the proposer should clearly state the candidate's contribution and give the address for reviewing the corresponding contribution, so that everyone can discuss and analyze it.
 The discussion email is sent to private@graphar.apache.org. The discussion will last at least 72 hours. PPMC members will fully express their views on the proposed email.
 The following is a template  discussion email:
@@ -28,7 +28,7 @@ You can communicate with candidates in advance to obtain his/her full name, and 
 :::
 
 ## Initiate vote in the community private mailing group
-If the discussion email does not receive the disagreement information within the specified time, the poll initiator needs to initiate a committer or PPMC member election vote on private mailing list.
+If the discussion email does not receive the disagreement information within the specified time, the poll initiator needs to initiate a committer or PPMC member election vote on the private mailing list.
 The voting email is sent to private@graphar.apache.org for at least 72 hours, and at least 3 votes +1 passed; if 0 votes or 1 vote -1 vote, the vote will fail; if a -1 vote is initiated, the voter needs to EXPLAIN the reason for the -1 score clearly so that everyone can understand and know.
 The following is a template  poll email: 
 ```shell
@@ -80,7 +80,7 @@ Thanks for everyone's support!
 ```
 
 :::caution
-If it is not passed, the result is "The vote for Candidate_Full_Name as an GraphAr committer or PPMC member" has FAILED and closed now."
+If it is not passed, the result is "The vote for Candidate_Full_Name as a GraphAr committer or PPMC member" has FAILED and closed now."
 :::
 
 ### Committer Invitation

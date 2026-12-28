@@ -6,13 +6,13 @@ sidebar_position: 3
 :::note
 [Apache GraphAr (incubating)](https://graphar.apache.org) is to build a community in full accordance with Apache’s rules. 
 Apache Committer is a term used in ASF (Apache Software Foundation) to refer to people who submit specific projects.
-Committer has the permission to write the GraphAr code base and can merge PR. 
-Anyone who has made enough contributions to the community and gained enough trust can become an Committer.
+Committer has the permission to write the GraphAr code base and can merge PRs. 
+Anyone who has made enough contributions to the community and gained enough trust can become a Committer.
 :::
 
-As long as anyone contributes to the GraphAr project, you are the officially recognized Contributor of the GraphAr project. 
+As long as you contribute to the GraphAr project, you are the officially recognized Contributor of the GraphAr project. 
 There is no exact standard for growing from Contributor to Committer. There is also no expected timetable, but Committer candidates are generally long-term active contributors. 
-Becoming Committer does not require considerable contributions to architecture improvements. 
+Becoming a Committer does not require considerable contributions to architecture improvements. 
 Or how many lines of code contributions, contributing code, contributing documents, participating in discussions on the mailing list, helping answer questions, etc., are all ways to increase your influence.
 
 List of potential contributions (in no particular order):

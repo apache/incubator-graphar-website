@@ -44,7 +44,7 @@ If you email us with a code snippet, make sure that:
 
 ### Tag Convention
 
-The mailing list follow the convention of prefixing subjects with one or more tags in order to
+The mailing list follows the convention of prefixing subjects with one or more tags in order to
 clarify the scope and purpose of messages. For example:
 
 - [ANNOUNCE] GraphAr 0.1.0 released
@@ -79,7 +79,7 @@ Before submitting an issue, please:
 
 ### Enhancement
 
-Enhancements or new feature proposals are also welcome. The more concrete and rationale the proposal is, the greater the chance it will be incorporated into future releases.
+Enhancements or new feature proposals are also welcome. The more concrete and rational the proposal is, the greater the chance it will be incorporated into future releases.
 
 ## Source code
 
@@ -87,7 +87,7 @@ Enhancements or new feature proposals are also welcome. The more concrete and ra
 
 ## Community Meeting
 
-We host a online meeting to provide spaces for synchronous discussions about the GraphAr project.
+We host an online meeting to provide spaces for synchronous discussions about the GraphAr project.
 During the meeting, we will cover various topics including project status, roadmap updates, and other relevant discussions.
 
 The community meeting runs weekly, every Tuesday at 7:00 PM (UTC+8).

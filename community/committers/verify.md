@@ -155,7 +155,7 @@ Non-PPMC/Non-IPMC member:
 I checked:
      1. All download links are valid
      2. Checksum and signature are OK
-     3. LICENSE and NOTICE are exist
+     3. LICENSE and NOTICE exist
      4. Build successfully on macOS(Big Sur)
      5. 
 ````
@@ -168,7 +168,7 @@ PPMC/IPMC member:
 I checked:
      1. All download links are valid
      2. Checksum and signature are OK
-     3. LICENSE and NOTICE are exist
+     3. LICENSE and NOTICE exist
      4. Build successfully on macOS(Big Sur)
      5. 
 ````
